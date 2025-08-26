@@ -6,12 +6,15 @@
         "dev": "wrangler dev",
         "deploy": "wrangler deploy --minify",
         "typecheck": "tsc --noEmit",
+        "check": "biome check . --write && pnpm typecheck",
+        "format": "biome format --write .",
         "cf-typegen": "wrangler types --env-interface CloudflareBindings"
     },
     "dependencies": {
         "hono": "^4.9.4"
     },
     "devDependencies": {
-        "wrangler": "^4.4.0"
+        "wrangler": "^4.4.0",
+        "@biomejs/biome": "^2.2.2"
     }
 }

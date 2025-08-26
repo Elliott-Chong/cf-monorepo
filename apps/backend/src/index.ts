@@ -1,10 +1,10 @@
-import { Hono } from 'hono'
+import { Hono } from 'hono';
 
-const app = new Hono()
+const app = new Hono();
 
 app.get('/', (c) => {
-  const meow = {'hello':'world'}
-  return c.text('Hello Hono!')
-})
+	const meow = { hello: 'world' };
+	return c.text('Hello Hono!');
+});
 
-export default app
+export default app;

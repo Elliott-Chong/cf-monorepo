@@ -1,7 +1,10 @@
 {
     "$schema": "node_modules/wrangler/config-schema.json",
-    "account_id": "eb8f66c36fadb2e725ffb308ecc704b4",
     "name": "elliott-web",
+    "account_id": "eb8f66c36fadb2e725ffb308ecc704b4",
+    "routes": [
+      {"custom_domain": true, "pattern": "tss.elliottchong.com"}
+    ],
     "main": ".output/server/index.mjs",
     "compatibility_date": "2025-08-25",
     "compatibility_flags": ["nodejs_compat"],

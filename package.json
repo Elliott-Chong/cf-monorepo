@@ -10,17 +10,14 @@
         "deploy:backend": "dotenv -- pnpm --filter @elliott/backend run deploy",
         "typecheck": "pnpm --parallel -r run typecheck",
         "cf:typegen": "pnpm --parallel -r run cf-typegen",
-        "lint": "biome check .",
-        "lint:fix": "biome check --write .",
-        "format": "biome format --write .",
-        "check": "biome check . && pnpm typecheck",
+        "format": "pnpm --parallel -r run format",
+        "check": "pnpm --parallel -r run check",
         "deploy:no-env": "pnpm --parallel -r run deploy"
     },
     "keywords": [],
     "author": "",
     "license": "ISC",
     "devDependencies": {
-        "@biomejs/biome": "^2.2.2",
         "dotenv-cli": "^10.0.0",
         "typescript": "^5.7.2"
     }
