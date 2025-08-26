@@ -1,0 +1,27 @@
+{
+    "name": "cf-monorepo",
+    "version": "1.0.0",
+    "private": true,
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "dev": "pnpm --parallel -r run dev",
+        "deploy": "dotenv -- pnpm --parallel -r run deploy",
+        "deploy:backend": "dotenv -- pnpm --filter @elliott/backend run deploy",
+        "typecheck": "pnpm --parallel -r run typecheck",
+        "cf:typegen": "pnpm --parallel -r run cf-typegen",
+        "lint": "biome check .",
+        "lint:fix": "biome check --write .",
+        "format": "biome format --write .",
+        "check": "biome check . && pnpm typecheck",
+        "deploy:no-env": "pnpm --parallel -r run deploy"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@biomejs/biome": "^2.2.2",
+        "dotenv-cli": "^10.0.0",
+        "typescript": "^5.7.2"
+    }
+}

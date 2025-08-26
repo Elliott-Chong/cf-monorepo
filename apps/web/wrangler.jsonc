@@ -1,0 +1,20 @@
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "account_id": "eb8f66c36fadb2e725ffb308ecc704b4",
+    "name": "elliott-web",
+    "main": ".output/server/index.mjs",
+    "compatibility_date": "2025-08-25",
+    "compatibility_flags": ["nodejs_compat"],
+    "assets": {
+      "directory": ".output/public"
+    },
+    "observability": {
+      "enabled": true
+    },
+    // "kv_namespaces": [
+    //   {
+    //     "binding": "CACHE",
+    //     "id": "<Your KV ID>"
+    //   }
+    // ]
+  }
